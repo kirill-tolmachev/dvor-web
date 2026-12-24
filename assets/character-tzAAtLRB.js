@@ -1,2 +1,0 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./factory-BqO1XgMn.js","./index-CalPHaq6.js","./index-Couxni8z.css"])))=>i.map(i=>d[i]);
-import{ot as e}from"./index-CalPHaq6.js";function t(){let t={load:async()=>{let n=(await e(async()=>{let{createFactory2:e}=await import(`./factory-BqO1XgMn.js`);return{createFactory2:e}},__vite__mapDeps([0,1,2]),import.meta.url)).createFactory2();Object.assign(t,n),await n.load()}};return t}export{t as createCharacterFactory};
